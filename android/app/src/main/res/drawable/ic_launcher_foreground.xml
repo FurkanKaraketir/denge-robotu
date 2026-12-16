@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Two-wheeled robot: body, medicine box on top with a crescent, two wheels -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#FFFFFFFF" android:pathData="M42,30h24v8h-24z" />
+    <path android:fillColor="#FFE5F4EF" android:pathData="M40,40h28a3,3 0,0 1,3 3v22a3,3 0,0 1,-3 3h-28a3,3 0,0 1,-3 -3v-22a3,3 0,0 1,3 -3z" />
+    <!-- crescent (hilal) on the box: outer circle r 8 at (53,54) minus inner circle r 6.4 at (55.5,54) -->
+    <path android:fillColor="#FF1E6F5C" android:pathData="M58.858,48.552A8,8 0,1 0,58.858 59.448A6.4,6.4 0,1 1,58.858 48.552z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M42,76m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M66,76m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0" />
+</vector>

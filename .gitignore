@@ -1,0 +1,19 @@
+# Only the firmware and the Android app are tracked
+/*
+!/.gitignore
+!/firmware/
+!/android/
+
+# Secrets
+secrets.h
+local.properties
+*.jks
+*.keystore
+google-services.json
+
+# Build output
+build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
